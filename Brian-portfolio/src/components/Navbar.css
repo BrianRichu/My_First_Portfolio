@@ -7,14 +7,15 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    margin: 10px 100px;
+    margin: 10px 70px;
 }
 .nav-menu{
     display: flex;
-    align-items: center;
+    align-items: center; 
     list-style: none;
-    gap: 60px;
+    gap: 50px;
     font-size: 20px;
+    margin-left: 70px;
 }
 .nav-connect{
     padding: 20px 40px;
